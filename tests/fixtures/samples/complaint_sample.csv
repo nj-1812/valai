@@ -1,0 +1,17 @@
+Field,Value
+NCRP Acknowledgement No,31411260012345
+Complaint Date,21-11-2026 12:05
+Complainant Name,Demo Complainant
+Mobile,+91 90000 00099
+Type of Fraud,Investment
+Transaction Date,21/11/2026 10:24:31
+Amount,"₹4,50,000"
+UTR No,632510241531
+Bank,Bank A
+Account No,000012341284
+IFSC,BNKA0000123
+Paid To,GrowthPay@BankB
+Website,https://invest-growth.example/plans
+Suspect Phone,+91 90000 00001
+Police Station,Cyber Police Station Chennai (demo)
+Description,"Saw an advert promising 30% monthly returns. Joined a chat group, opened an account on the website and paid ₹4,50,000 by UPI. Could not withdraw; the group was deleted. (Fictional sample.)"

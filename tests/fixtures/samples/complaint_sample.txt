@@ -1,0 +1,15 @@
+NCRP Ack No: 31411260012345
+Complaint Date: 21-11-2026 12:05 PM
+Complainant Name: Demo Complainant
+Mobile: 90000 00099
+Type of Fraud: Investment
+Transaction Date: 21-11-2026 10:24:31 AM
+Amount: Rs. 4,50,000/-
+UTR: 6325 1024 1531
+Bank: Bank A
+IFSC: BNKA0000123
+Paid To: GrowthPay@BankB
+Website: invest-growth.example
+Suspect Phone: +91 90000 00001
+Description: Saw an advert promising high monthly returns.
+Joined a chat group and paid by UPI. Could not withdraw. (Fictional sample.)

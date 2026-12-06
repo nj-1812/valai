@@ -1,0 +1,19 @@
+{
+  "complaint": {
+    "ncrp_ack_no": "31411260012345",
+    "complaint_datetime": "2026-11-21T12:05:00+05:30",
+    "complainant_name": "Demo Complainant",
+    "mobile": "9000000099",
+    "fraud_type": "investment",
+    "transaction_datetime": "2026-11-21T04:54:31Z",
+    "amount": 450000,
+    "utr": "632510241531",
+    "bank": "Bank A",
+    "account_no": "000012341284",
+    "ifsc": "BNKA0000123",
+    "payee": "GrowthPay@BankB",
+    "website": "invest-growth.example",
+    "suspect_phone": ["+91 90000 00001"],
+    "description": "Paid ₹4,50,000 by UPI to an 'investment' website after joining a chat group. Could not withdraw. (Fictional sample.)"
+  }
+}
