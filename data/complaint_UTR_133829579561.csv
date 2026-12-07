@@ -1,9 +1,9 @@
 Field,Value
-NCRP Acknowledgement No,
+NCRP Acknowledgement No,22912260113745
 Complaint Date,
 Complainant Name,Nihitha Juliet A
 Mobile,
-Type of Fraud,
+Type of Fraud,"Online shopping fraud (Instagram seller, UPI payment)"
 Transaction Date,06/12/2026 14:36:00
 Amount,"₹1,350"
 UTR No,133829579561
@@ -11,6 +11,6 @@ Bank,City Union Bank Ltd
 Account No,XXXXXXXX1678
 IFSC,
 Paid To,Lavraj Meena
-Website,
-Suspect Phone,
-Description,"UPI payment of ₹1,350 via WhatsApp Pay on 6 Dec 2026 at 2:36 pm from City Union Bank a/c ending 1678 to 'Lavraj Meena' (transaction ID 133829579561). The receipt does not show the payee's UPI ID. Candidates from the QR codes shared: lavraj11@fam (name matches) and 6370740611@naviaxis (amount matches). Complainant assumed to be the payer - officer to confirm."
+Website,https://www.instagram.com/khushiclothingindia/
+Suspect Phone,8000602867
+Description,"Instagram page khushiclothingindia advertised 'any 3 dresses for Rs 1,350'. The seller (WhatsApp +91 8000602867) demanded a 'compulsory billing charge' to be 'refunded in 5 minutes', UPI only. The complainant made two WhatsApp Pay payments from City Union Bank a/c ending 1678 to 'Lavraj Meena' (UPI ID lavraj11@fam per the seller's QR card): Rs 2,000 at 14:35 (UTR 133829566099, the 'billing charge') and Rs 1,350 at 14:36 (UTR 133829579561, the order). Total loss Rs 3,350. No goods were delivered. This file records the Rs 1,350 payment; the Rs 2,000 payment went to the same payee. lavraj11@fam showed 'Account suspended' on 7 Dec 2026 01:15. The scammers then sent many more QR codes and UPI IDs as a fake 'refund' (see suspected_accounts.csv); none were paid."
